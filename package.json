@@ -1,5 +1,5 @@
 {
-  "name": "say-mcp-server",
+  "name": "@iflow-mcp/say-mcp-server",
   "version": "0.1.0",
   "description": "MCP server for macOS text-to-speech functionality",
   "type": "module",
